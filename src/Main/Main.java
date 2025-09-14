@@ -8,7 +8,7 @@ import java.util.Scanner;
 
 public class Main {
     
-    public static Scanner inp = new Scanner(System.in); // 👈 only one global scanner
+    public static Scanner inp = new Scanner(System.in); 
     
     public static void main(String[] args) {
         Conf db = new Conf();
@@ -40,10 +40,10 @@ public class Main {
                    
                     break;
                 case 4:
-                    System.out.println("👋 Exiting program...");
+                    System.out.println("Exiting program...");
                     break;
                 default:
-                    System.out.println("❌ Invalid choice. Try again.");
+                    System.out.println("Invalid choice. Try again.");
             }
     }
 }

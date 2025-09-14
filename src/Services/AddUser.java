@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 public class AddUser {
     
-    Conf db = new Conf();   // ✅ create db here directly
+    Conf db = new Conf();
     Scanner inp;
     
     public AddUser(Scanner scanner) {
@@ -30,6 +30,6 @@ public class AddUser {
         String sqlUser = "INSERT INTO Users (U_name, U_type, U_email, U_phonenumber) VALUES (?, ?, ?, ?)";
         db.addRecord(sqlUser, nm, tp, em, pn);
 
-        System.out.println("✅ User record inserted successfully!");
+        System.out.println("User record inserted successfully!");
     }
 }
